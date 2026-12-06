@@ -217,6 +217,22 @@ PRACTICE QUESTION OF INHERITANCE
 
 -POLYMORPHISM
 
+#Day26
+
+-Encapsulation
+
+#Day27
+
+-Exception Handling
+
+#Day29
+
+-MODULE practice
+
+#Day30
+
+-Practice of Exception Handling
+
 #Day31
 
 -LAMDA FUNCTION
