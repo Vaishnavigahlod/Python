@@ -217,6 +217,45 @@ PRACTICE QUESTION OF INHERITANCE
 
 -POLYMORPHISM
 
+#Day31
+
+-LAMDA FUNCTION
+-String concatenation
+-map function
+-FILTER FUNCTION
+-SORTED FUNCTION
+
+#Day32
+
+-Filtering Out Inactive Users
+-Sorting a List of Products by Price
+-Conditional Formatting / Quick Inline Logic
+- Cleaning Up String Input (Stripping Whitespace)
+
+#Day37
+
+-STRING MANIPULATION
+-String indexing and slicing
+1)lower()
+2)upper()
+3)strip()
+4)replace method replace(old, new)
+5)split method (list me convert karta hai) split using (,)
+6)join method (list ke elemenet ko join karta hai)
+
+#Day38
+
+-GENERATOR
+
+#Day39
+
+-Operation on data structures
+
+#Day40
+
+-LINEAR SEARCH
+-BINARY SEARCH
+
  practice of Exception handling
  
  ##Technology Used:
