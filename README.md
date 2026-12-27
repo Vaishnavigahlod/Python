@@ -273,6 +273,25 @@ PRACTICE QUESTION OF INHERITANCE
 -BINARY SEARCH
 
  practice of Exception handling
+
+ #Day 41
+
+-core operations
+-Operation on data structures
+
+#Day42
+
+-Sorting
+
+1.BUBBLE SORT
+2.SELECTION SORT 
+
+#Day44
+
+-1.RECURSION
+-2.Identity Operator
+-3.MEMBERSHIP OPERATOR
+-4.RANGE		
  
  ##Technology Used:
 
